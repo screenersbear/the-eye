@@ -18,7 +18,7 @@
   "built/app.css": "00126c632d2406493cff4ecada4944a7298a72a805e82bbbd02f39865a6df3d0",
   "built/app.js": "beff4967c4580316490385e128989de6fd56944e6b87a4e206732c58f20e7a3a",
   "built/markup.js": "86e09b92b00d93fb07b9b8e0fbb2905a6380c12861b9196c690b2a2b2927ce64",
-  "built/shared-data.js": "63472dbb82f924e1c63de9cfa309b56673cad5cec6132db6620e788d91f5256a",
+  "built/shared-data.js": "0f4f8c9ceab71ce573cc6c840f4214f76729d37bf6feca3d4f3a0e771157d344",
   "components/band.js": "2d9f37c5d07513ebe620e29c1e6fd4b386ad84c2463786d6ca6d3b05432f195b",
   "components/board-groups.js": "2164f51fe41e412cd7b6a256c7edd469d6c2ed97b5f4391775ee7ba5af6d3de5",
   "components/bottom-bar.js": "113677df0243347af04bfeb6b6eb8384cc033eaa0ff9e7b05d785d3fa430ef7c",
@@ -96,7 +96,7 @@
   "data/shared/backup-json.js": "70e89992c35cedbb6b2c5cf5fa2740b98b6ad483416871f3f45946d814a71380",
   "data/shared/backups.js": "cdbae12b9b88e63cf19626ca97619ce1b8e1128314bb230c4bcd341e1d7ce41b",
   "data/shared/basics.js": "1f5f0d9ca025e791f342bed833811b2f82f97ff33be02e6003842d193a1ad688",
-  "data/shared/brain-notes.js": "64a512e54ccc19fc6a09c2750b772218fa26b38a53f36f829f3773921b6a2ea9",
+  "data/shared/brain-notes.js": "65ebd38f94e3dd1e0c87dde2d3ebda51295a5ac638fc6b8f17b9ae7ddc9a8a16",
   "data/shared/connect.js": "e3557d3183b16452921f002b4771a0f03657ab3153095086c6ad3e7edfec2f94",
   "data/shared/df-data.js": "10445aa260bc0c47b43475c97b430ad5bb91cc1d2cf2a6b1ace8da510d8f3034",
   "data/shared/edge-pull.js": "149ea73a82f0ce97f86dee6042c2b477f873758eb680a27888716338030ee8b8",
@@ -405,7 +405,7 @@
   "styles/talents.css": "4eff235b804c0cad3e8bdc19d95d9b1f751b303ef7749d137da3333be2ff7898",
   "styles/toast.css": "a9bd2f736be7cd5cdfaedf95331d3c359c713fc51d450f7469fbe6c65fa5f22c",
   "styles/today-card.css": "0e4f5c18740ff065560767cc9e39e50c840c43585b927e2534e33d9cefa24b48",
-  "sw.js": "f1b881e931dda3ccd56968da91a3cf426398dcadd034b832b4522ec8d87a7cc7",
+  "sw.js": "e2366ae4f1fb49fb393ab3645bfe1a974adeeafd6cc7c24938ac5131dcb3818f",
   "world-map.svg": "6d177e23300d6f6e550f9551a2c36b5d637de7bbef89833f35a138d67a9083a7"
  },
  "keep": [
@@ -423,6 +423,6 @@
  ],
  "name": "The Eye",
  "notebook": "the-eye",
- "suite": "e903f7a",
- "suite_folder": "../../suite"
+ "suite": "f71948c",
+ "suite_folder": "../../../../../../../Users/starkyproductions/Library/CloudStorage/GoogleDrive-starky@starkymorillo.com/My Drive/Claude/Documenting Fictions"
 }
