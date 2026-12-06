@@ -13,6 +13,8 @@
       <p class="band-line"><b>Overview</b><span class="band-rule"></span><span class="band-date"></span></p>
     </header>
 
+    <!-- Two columns on a computer monitor (styles/desktop.css): what needs doing, then the lists of shoots. On a phone these wrappers don't change anything. -->
+    <div class="overview-col">
     <!-- The Today card (pages/overview/today-card.js): only what needs you now, in place of the pop-ups that opened on launch: the two most urgent, then N MORE IN TODAY'S REPORT with how many in all at the top; with two or fewer, FULL REPORT at the top instead (the band's bell went on 14 Nov). Hidden when there's nothing. -->
     <div class="today-card" id="todayCard" hidden>
       <div class="today-card-head"><h2>Today</h2><span class="today-count" id="todayCount"></span><button type="button" class="today-report" id="todayReportBtn" hidden>Full report<svg viewBox="0 0 24 24" width="11" height="11" aria-hidden="true"><polyline points="9 5 16 12 9 19"/></svg></button></div>
@@ -30,6 +32,8 @@
       <div id="nextShootCard"></div>
     </div>
 
+    </div>
+    <div class="overview-col">
     <div class="section-block" id="upcomingSection">
       <h2>Upcoming shoots <span id="upcomingCount"></span></h2>
       <div id="upcomingShootsList" class="mini-list"></div>
@@ -43,6 +47,7 @@
     <div class="section-block" id="upcomingDeadlinesSection">
       <h2>Upcoming deadlines <span id="upcomingDeadlinesCount"></span></h2>
       <div id="upcomingDeadlinesShootsList" class="mini-list"></div>
+    </div>
     </div>
   </section>
 
@@ -628,6 +633,18 @@
     <div class="finals-ref-foot">
       <button type="button" class="finals-ref-later" id="finalsRefLater">Not now</button>
       <button type="button" class="finals-ref-send" id="finalsRefSend" disabled>Send to Ref</button>
+    </div>
+  </div>
+</div>
+<div id="profilePhotosOverlay" class="modal-overlay" hidden>
+  <div class="modal rounded-modal finals-ref opt-sheet" role="dialog" aria-modal="true" aria-labelledby="profilePhotosTitle">
+    <div class="finals-ref-head"><h2 class="finals-ref-title" id="profilePhotosTitle">New profile photo?</h2>
+      <button type="button" class="finals-ref-close" id="profilePhotosClose" aria-label="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button></div>
+    <div class="finals-ref-tags profile-photos-people" id="profilePhotosPeople"></div>
+    <p class="finals-ref-line" id="profilePhotosLine"></p>
+    <div class="finals-ref-grid" id="profilePhotosGrid"></div>
+    <div class="finals-ref-foot">
+      <button type="button" class="finals-ref-send profile-photos-done" id="profilePhotosDone">Not now</button>
     </div>
   </div>
 </div>

@@ -31,6 +31,11 @@ built/shared-data.js smaller
   data/shared/backup-json.js
   data/shared/backups.js
   data/shared/brain-notes.js
+  data/shared/sync-merge.js
+  data/shared/sync-github.js
+  data/shared/sync-key.js
+  data/shared/sync-run.js
+  data/shared/sync-photos.js
   components/shared/backup-sheet.js
   components/shared/restore-sheet.js
   components/shared/pending-sheet.js
@@ -121,8 +126,12 @@ built/app.css smaller
   styles/shoot-mode-dark-popups.css
   styles/options-sheet.css
   styles/finals-ref.css
+  styles/profile-photos.css
   styles/remind-sheet.css
   styles/shared/pending.css
+  styles/shared/desktop.css
+  styles/date-fields.css
+  styles/desktop.css
 
 # The screens and popups, in the order they sit in the page. Each piece starts
 # with a line saying what it is, which isn't joined.
@@ -134,6 +143,7 @@ built/markup.js
   pages/shoot/shoot-more.html
   pages/shoot/status-sheet.html
   pages/shoot/finals-ref.html
+  pages/shoot/profile-photos.html
   pages/app-menu/photographer.html
   pages/shoot/people.html
   pages/shoot/location.html
@@ -202,6 +212,7 @@ built/app.js smaller
   components/shoot-stage.js
   components/today-items.js
   components/selects-wait.js
+  components/date-keys.js
   components/shelf-items.js
   components/people-out.js
   components/talent-since.js
@@ -210,6 +221,7 @@ built/app.js smaller
   components/finals-tags.js
   components/status-steps.js
   components/project-cover.js
+  components/profile-photos.js
   components/helpers.js
   components/held-upright.js
   components/shoot-kinds.js
@@ -220,6 +232,8 @@ built/app.js smaller
   data/migrate.js
   data/load.js
   data/save.js
+  data/photo-sync.js
+  data/sync.js
   components/shoot-row.js
   components/project-groups.js
   data/image-store.js
@@ -314,12 +328,14 @@ built/app.js smaller
   pages/shoot-options/change-status.js
   pages/shoot-options/add-to-project.js
   pages/shoot/shoot-front.js
+  pages/shoot/category-row.js
   pages/shoot/front-cards.js
   pages/shoot/stage-cards.js
   pages/shoot/report-cards.js
   pages/shoot/next-step.js
   pages/shoot/status-sheet.js
   pages/shoot/finals-ref.js
+  pages/shoot/profile-photos.js
   pages/shoot/status-card.js
   pages/selects/selects-acts.js
   pages/selects/remind-sheet.js
@@ -361,6 +377,8 @@ built/app.js smaller
   pages/stats/regions-map.js
   pages/stats/stats-pages.js
   components/render-all.js
+  components/sync-shape.js
+  components/sync-images.js
   pages/notices/report-day.js
   pages/shoot-mode/shot-list.js
   pages/shoot-mode/shoot-mode.js

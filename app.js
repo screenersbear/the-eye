@@ -9,6 +9,8 @@
   window.EyeParts.addShootStage(ed);
   window.EyeParts.addTodayItems(ed);
   window.EyeParts.addSelectsWait(ed);
+  window.EyeParts.addDateKeys(ed);
+  ed.watchDateKeys(document); // a date typed with the keys saves (components/date-keys.js)
   window.EyeParts.addShelfItems(ed);
   window.EyeParts.addPeopleOut(ed);
   window.EyeParts.addTalentSince(ed);
@@ -17,6 +19,7 @@
   window.EyeParts.addFinalsTags(ed);
   window.EyeParts.addStatusSteps(ed);
   window.EyeParts.addProjectCover(ed);
+  window.EyeParts.addProfilePhotos(ed);
   window.EyeParts.addHelpers(ed);
   // iOS Safari only computes :active styles on elements it thinks have a
   // touch listener — this no-op unlocks tap-flash feedback app-wide.
@@ -145,12 +148,14 @@
   window.EyeParts.addShootOptionsAddToProject(ed);
   // The shoot's page in the round 2 look: front page, cards, next step, status.
   window.EyeParts.addShootFront(ed);
+  window.EyeParts.addCategoryRow(ed);
   window.EyeParts.addShootFrontCards(ed);
   window.EyeParts.addShootStageCards(ed);
   window.EyeParts.addShootReportCards(ed);
   window.EyeParts.addShootNextStep(ed);
   window.EyeParts.addShootStatusSheet(ed);
   window.EyeParts.addFinalsToRef(ed);
+  window.EyeParts.addShootProfilePhotos(ed);
   window.EyeParts.addShootStatusCard(ed);
   window.EyeParts.addSelectsActs(ed);
   window.EyeParts.addRemindSheet(ed);
@@ -212,8 +217,13 @@
   window.EyeParts.addSwipeTabs(ed);
   window.EyeParts.addNavigator(ed);
   window.EyeParts.addBand(ed);
+  window.EyeParts.addSyncShape(ed);
+  window.EyeParts.addSyncImages(ed);
+  window.EyeParts.addPhotoSync(ed);
+  window.EyeParts.addSync(ed);
   if (selectsStamped) ed.saveState();
   // The one list of people: a name changed on its page comes in first, then
   // The Eye tells the list its shoots (components/people-out.js).
   ed.takePeopleEdits().catch(() => 0).then(() => ed.tellPeople(3000));
+  ed.startSync(); // the same on every device (data/sync.js)
 })();
